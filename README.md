@@ -1,8 +1,8 @@
-# 📊 AI Sentiment Analysis Dashboard
+#  AI Sentiment Analysis Dashboard
 
 An AI-powered web application that analyzes customer reviews using both traditional NLP and Transformer-based models. The dashboard provides interactive visualizations, AI-generated business insights, and downloadable analysis reports.
 
-## 🌐 Live Demo
+## Live Demo
 
 🔗 **Live App:** https://ai-sentiment-analysis-dashboard-kpxce4wmkfbkcqdcgytwfs.streamlit.app/
 
@@ -10,7 +10,7 @@ An AI-powered web application that analyzes customer reviews using both traditio
 
 ---
 
-# 🚀 Features
+# Features
 
 - Upload customer reviews in CSV format
 - Analyze sentiment using **VADER**
@@ -26,7 +26,7 @@ An AI-powered web application that analyzes customer reviews using both traditio
 
 ---
 
-# 🛠️ Tech Stack
+# Tech Stack
 
 | Category | Technology |
 |----------|------------|
@@ -42,7 +42,7 @@ An AI-powered web application that analyzes customer reviews using both traditio
 
 ---
 
-# 📸 Application Preview
+# Application Preview
 
 ### Dashboard Overview
 
@@ -71,7 +71,7 @@ An AI-powered web application that analyzes customer reviews using both traditio
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```text
 AI-Sentiment-Analysis-Dashboard/
@@ -91,7 +91,7 @@ AI-Sentiment-Analysis-Dashboard/
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 Clone the repository
 
@@ -125,7 +125,7 @@ streamlit run dashboard.py
 
 ---
 
-# 💡 Future Improvements
+# Future Improvements
 
 - Support Excel and JSON uploads
 - Real-time review monitoring
@@ -136,7 +136,7 @@ streamlit run dashboard.py
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Khushi Pal**
 
