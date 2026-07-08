@@ -19,7 +19,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📊 Sentiment Analysis Dashboard")
+st.title("Sentiment Analysis Dashboard")
 st.caption(
     "Analyze customer reviews using VADER or RoBERTa, visualize sentiment trends, and generate AI-powered customer insights."
 )
@@ -106,14 +106,14 @@ if model_choice == "Compare Both Models":
 
 reviews_text = "\n".join(df["review"])
 
-with st.spinner("🤖 Generating AI Insights..."):
+with st.spinner("Generating AI Insights..."):
     summary = generate_summary(reviews_text)
 
 positive = (df["Sentiment"] == "Positive").sum()
 negative = (df["Sentiment"] == "Negative").sum()
 neutral = (df["Sentiment"] == "Neutral").sum()
 
-st.header("📈 Dashboard Summary")
+st.header("Dashboard Summary")
 
 col1, col2, col3 = st.columns(3)
 
@@ -130,7 +130,7 @@ with col3:
 
     import matplotlib.pyplot as plt
 
-st.header("📊 Visual Analytics")
+st.header("Visual Analytics")
 
 left, right = st.columns(2)
 
@@ -159,13 +159,13 @@ with right:
     st.pyplot(bar_fig)
     st.divider()
 
-st.header("☁️ Most Frequent Words")
+st.header("Most Frequent Words")
 
 wordcloud_fig = generate_wordcloud(reviews_text)
 
 st.pyplot(wordcloud_fig)
 
-st.header("📈 Confidence Scores")
+st.header("Confidence Scores")
 
 confidence_fig = confidence_chart(df)
 
@@ -174,7 +174,7 @@ st.divider()
 
 # -------AI Customer Insights-------
 
-st.header("🤖 AI Customer Insights")
+st.header("AI Customer Insights")
 
 with st.container(border=True):
     st.markdown(summary)
@@ -194,8 +194,8 @@ if model_choice == "Compare Both Models":
 
 # ---------- Reviews ----------
 
-st.header("📝 Customer Reviews")
-st.subheader("🎯 Filter Reviews")
+st.header("Customer Reviews")
+st.subheader("Filter Reviews")
 
 selected_sentiment = st.selectbox(
     "Choose Sentiment",
@@ -208,7 +208,7 @@ else:
     filtered_df = df[df["Sentiment"] == selected_sentiment]
 
 
-st.subheader("🔍 Search Reviews")
+st.subheader("Search Reviews")
 
 search = st.text_input("Enter a keyword")
 
@@ -225,11 +225,11 @@ st.dataframe(
 
 csv = filtered_df.to_csv(index=False).encode("utf-8")
 
-st.header("📥 Export Results")
+st.header("Export Results")
 
 st.caption("Download the filtered sentiment analysis as a CSV file.")
 st.download_button(
-    label="📥 Download Results",
+    label="Download Results",
     data=csv,
     file_name="sentiment_results.csv",
     mime="text/csv"
